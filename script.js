@@ -286,7 +286,8 @@
   const planForm = planModal?.querySelector("[data-plan-form]");
   const plans = {
     red: { title: "Plano Red", icon: "R", cta: "Continuar para o pagamento" },
-    duplo: { title: "Plano Duplo", icon: "D", cta: "Continuar no WhatsApp" }
+    duplo: { title: "Plano Duplo", icon: "D", cta: "Continuar no WhatsApp" },
+    mensal: { title: "Plano Mensal", icon: "M", cta: "Continuar para o pagamento" }
   };
   let planHref = "";
   let planTrigger = null;
