@@ -329,10 +329,7 @@
     else cleanupPlan();
   };
 
-  // Form of the plans turned off for now (2026-12-04): the buttons go straight to the plan link.
-  // To turn it back on, set this to true and put back the in.v1.js script tag in index.html.
-  const planFormOn = false;
-  if (planFormOn) document.querySelectorAll("[data-plan]").forEach((button) => {
+  document.querySelectorAll("[data-plan]").forEach((button) => {
     button.addEventListener("click", (event) => {
       if (openPlan(button.dataset.plan, button)) event.preventDefault();
     });
